@@ -1,4 +1,3 @@
-{% import systemMacro('orderBy.html') as order %}
 <div class="{{ theme.panel }}">
     <table class="{{ theme.table.default }}">
         <thead>
@@ -6,20 +5,16 @@
                 <th class="w-12"></th>          
                 <th class="">{{ columns.actions }}</th>
                 <th class="">
-                    {{ order.orderByLink('users','date_created') }}
                     {{ columns.created }}
                 </th>
                 <th class="">{{ columns.last_login }}</th>               
                 <th class="">
-                    {{ order.orderByLink('users','status') }}
                     {{ columns.status }}
                 </th>               
                 <th class="">
-                    {{ order.orderByLink('users','user_name') }}
                     {{ columns.user_name }}
                 </th>
-                <th>
-                    {{ order.orderByLink('users','email') }}
+                <th>                   
                     {{ columns.email }}
                 </th>              
                 <th>{{ columns.name }}</th>                    
