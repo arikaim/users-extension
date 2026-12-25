@@ -131,15 +131,5 @@
                 {% endfor %}
             </tbody>
         </table>  
-
-        <h4 class="font-bold my-2">
-            {{ labels.options }}
-        </h4>
-        {{  component('semantic~orm.options.view',{ 
-                model: 'UserOptions',
-                extension: 'users',
-                id: user.id
-            }) 
-        }}
     </div>
 {% endcomponent %}
