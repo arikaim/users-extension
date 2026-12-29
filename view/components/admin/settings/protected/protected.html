@@ -1,5 +1,9 @@
 {% component 'system:admin.panel' %}
     <div class="mt-8">
-        {{ component('semantic~buttons.page-url',{ class: 'fluid', url: '/user', label: labels.page }) }}
+        <a  
+            class="btn btn-outline btn-default" 
+            href="/user">
+            {{ labels.page }}
+        </a>
     </div>
 {% endcomponent %}
